@@ -53,7 +53,7 @@
 		"inspect": "npx -y @modelcontextprotocol/inspector node src/index.js"
 	},
 	"dependencies": {
-		"@modelcontextprotocol/sdk": "^1.32.0",
+		"@modelcontextprotocol/sdk": "^1.32.3",
 		"zod": "^4.6.6"
 	},
 	"overrides": {
